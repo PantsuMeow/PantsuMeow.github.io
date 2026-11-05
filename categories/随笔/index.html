@@ -178,13 +178,6 @@
 
 
 
-  
-
-
-  <link rel="stylesheet" href="https://npm.webcache.cn/gitalk/dist/gitalk.css" />
-
-
-
 
 
   
@@ -1890,6 +1883,8 @@
 
 
 
+
+
   
 
   
@@ -1899,35 +1894,24 @@
   
   
   <script
-    src="https://npm.webcache.cn/gitalk@1.8.0/dist/gitalk.min.js"
+    src="https://npm.webcache.cn/twikoo@1.6.16/dist/twikoo.all.min.js"
     
     
     data-pjax
     
-    integrity="sha384-kspnZUWBoSWwoJHa0hBCXYbHGbhvU/lcEH5O8eVbSDhbPwsiVUTp/aGX/z/5EuMA" crossorigin="anonymous"
+    integrity="sha384-lDHsr5aZmkMS0eKnsUu6e9RWP&#43;dRmn7sgjRAKGOAoXfMyzbUK6Qi86zZK7R&#43;KvRV" crossorigin="anonymous"
   ></script>
 
 
-  
   <script data-pjax>
-    if (window.Gitalk) {
-      var gitalkId = 'location.pathname';
-      var gitalk = new Gitalk({
-        clientID: 'Ov23liyGSa8x9lVK08nc',
-        clientSecret: 'f3c0049ab01822dfd4f6e4b60f287bb294d6ee87',
-        repo: 'gittalk-for-pantsu0721',
-        owner: 'PantsuMeow',
-        admin: JSON.parse("\"[PantsuMeow]\""),
-        id: gitalkId, 
-        distractionFreeMode: false 
+    if (window.twikoo) {
+      twikoo.init({
+        envId: 'https:\/\/twikoo-for-pantsu0721.vercel.app\/',
+        el: '.tcomment',
+        region: '',
       })
-      if (document.getElementById('comments')) {
-        gitalk.render('comments')
-      }
     }
   </script>
-
-
 
 
 
@@ -2012,7 +1996,7 @@
   `;
   console.log(String.raw`%c ${reimuCopyright}`, "color: #fa7298;");
   console.log(
-    "%c AboutMe" + " %c https://pantsu0721.com ",
+    "%c AboutMe" + " %c https://meow.pantsu0721.top ",
     "color: white; background: #fa7298; padding:5px 0;",
     "padding:4px;border:1px solid #fa7298;",
   );

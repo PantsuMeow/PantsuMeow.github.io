@@ -177,13 +177,6 @@
 
 
 
-  
-
-
-  <link rel="stylesheet" href="https://npm.webcache.cn/gitalk/dist/gitalk.css" />
-
-
-
 
 
   
@@ -970,6 +963,33 @@ Re：从零开始的异世界生活 第四季 丧失篇
       
 
       
+        <a
+          data-aos="zoom-in"
+          href="https://blog.pantsu0721.top/post/2026/2026-05-23-2026%E5%B9%B41%E6%9C%88%E7%95%AA%E7%AE%80%E8%AF%84/#comments"
+          class="article-comment-link"
+        >
+          <span
+            class="post-comments-count twikoo-comment-count"
+            data-path="https//blog.pantsu0721.top/post/2026/2026-05-23-2026%e5%b9%b41%e6%9c%88%e7%95%aa%e7%ae%80%e8%af%84/"
+            itemprop="commentCount"
+          ></span>
+          留言
+        </a>
+        <script>
+          twikoo.getCommentsCount({
+            envId: 'https:\/\/twikoo-for-pantsu0721.vercel.app\/',
+            region: '',
+            urls: [
+              'https\/\/blog.pantsu0721.top\/post\/2026\/2026-05-23-2026%e5%b9%b41%e6%9c%88%e7%95%aa%e7%ae%80%e8%af%84\/'
+            ],
+            includeReply: false
+          }).then((res) => {
+            document.querySelector('.twikoo-comment-count').innerText = res[0].count;
+          }).catch((err) => {
+            console.error(err);
+          });
+        </script>
+      
 
       
 
@@ -1001,7 +1021,7 @@ Re：从零开始的异世界生活 第四季 丧失篇
           
           
             <img
-              data-src="/banners/2.avif"
+              data-src="/banners/20.avif"
               data-sizes="auto"
               alt="UE5美术项目《你的门子》"
               class="lazyload"
@@ -1024,7 +1044,7 @@ Re：从零开始的异世界生活 第四季 丧失篇
           
           
             <img
-              data-src="/banners/17.avif"
+              data-src="/banners/16.avif"
               data-sizes="auto"
               alt="《Summer Pockets REFLECTION BLUE》游戏评价[回忆评价]"
               class="lazyload"
@@ -1050,13 +1070,13 @@ Re：从零开始的异世界生活 第四季 丧失篇
 
 
 
-
-
   <div
     id="comments"
-    class="gtcomment"
+    class="tcomment"
     data-aos="fade-up"
   ></div>
+
+
 
 
 
@@ -1875,6 +1895,8 @@ Re：从零开始的异世界生活 第四季 丧失篇
 
 
 
+
+
   
 
   
@@ -1884,35 +1906,24 @@ Re：从零开始的异世界生活 第四季 丧失篇
   
   
   <script
-    src="https://npm.webcache.cn/gitalk@1.8.0/dist/gitalk.min.js"
+    src="https://npm.webcache.cn/twikoo@1.6.16/dist/twikoo.all.min.js"
     
     
     data-pjax
     
-    integrity="sha384-kspnZUWBoSWwoJHa0hBCXYbHGbhvU/lcEH5O8eVbSDhbPwsiVUTp/aGX/z/5EuMA" crossorigin="anonymous"
+    integrity="sha384-lDHsr5aZmkMS0eKnsUu6e9RWP&#43;dRmn7sgjRAKGOAoXfMyzbUK6Qi86zZK7R&#43;KvRV" crossorigin="anonymous"
   ></script>
 
 
-  
   <script data-pjax>
-    if (window.Gitalk) {
-      var gitalkId = 'location.pathname';
-      var gitalk = new Gitalk({
-        clientID: 'Ov23liyGSa8x9lVK08nc',
-        clientSecret: 'f3c0049ab01822dfd4f6e4b60f287bb294d6ee87',
-        repo: 'gittalk-for-pantsu0721',
-        owner: 'PantsuMeow',
-        admin: JSON.parse("\"[PantsuMeow]\""),
-        id: gitalkId, 
-        distractionFreeMode: false 
+    if (window.twikoo) {
+      twikoo.init({
+        envId: 'https:\/\/twikoo-for-pantsu0721.vercel.app\/',
+        el: '.tcomment',
+        region: '',
       })
-      if (document.getElementById('comments')) {
-        gitalk.render('comments')
-      }
     }
   </script>
-
-
 
 
 
@@ -1997,7 +2008,7 @@ Re：从零开始的异世界生活 第四季 丧失篇
   `;
   console.log(String.raw`%c ${reimuCopyright}`, "color: #fa7298;");
   console.log(
-    "%c AboutMe" + " %c https://pantsu0721.com ",
+    "%c AboutMe" + " %c https://meow.pantsu0721.top ",
     "color: white; background: #fa7298; padding:5px 0;",
     "padding:4px;border:1px solid #fa7298;",
   );

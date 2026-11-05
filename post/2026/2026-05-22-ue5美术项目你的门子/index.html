@@ -177,13 +177,6 @@
 
 
 
-  
-
-
-  <link rel="stylesheet" href="https://npm.webcache.cn/gitalk/dist/gitalk.css" />
-
-
-
 
 
   
@@ -754,6 +747,33 @@
       
 
       
+        <a
+          data-aos="zoom-in"
+          href="https://blog.pantsu0721.top/post/2026/2026-05-22-ue5%E7%BE%8E%E6%9C%AF%E9%A1%B9%E7%9B%AE%E4%BD%A0%E7%9A%84%E9%97%A8%E5%AD%90/#comments"
+          class="article-comment-link"
+        >
+          <span
+            class="post-comments-count twikoo-comment-count"
+            data-path="https//blog.pantsu0721.top/post/2026/2026-05-22-ue5%e7%be%8e%e6%9c%af%e9%a1%b9%e7%9b%ae%e4%bd%a0%e7%9a%84%e9%97%a8%e5%ad%90/"
+            itemprop="commentCount"
+          ></span>
+          留言
+        </a>
+        <script>
+          twikoo.getCommentsCount({
+            envId: 'https:\/\/twikoo-for-pantsu0721.vercel.app\/',
+            region: '',
+            urls: [
+              'https\/\/blog.pantsu0721.top\/post\/2026\/2026-05-22-ue5%e7%be%8e%e6%9c%af%e9%a1%b9%e7%9b%ae%e4%bd%a0%e7%9a%84%e9%97%a8%e5%ad%90\/'
+            ],
+            includeReply: false
+          }).then((res) => {
+            document.querySelector('.twikoo-comment-count').innerText = res[0].count;
+          }).catch((err) => {
+            console.error(err);
+          });
+        </script>
+      
 
       
 
@@ -785,7 +805,7 @@
           
           
             <img
-              data-src="/banners/25.avif"
+              data-src="/banners/23.avif"
               data-sizes="auto"
               alt="2025年10月番简评"
               class="lazyload"
@@ -808,7 +828,7 @@
           
           
             <img
-              data-src="/banners/20.avif"
+              data-src="/banners/13.avif"
               data-sizes="auto"
               alt="2026年1月番简评"
               class="lazyload"
@@ -834,13 +854,13 @@
 
 
 
-
-
   <div
     id="comments"
-    class="gtcomment"
+    class="tcomment"
     data-aos="fade-up"
   ></div>
+
+
 
 
 
@@ -1615,6 +1635,8 @@
 
 
 
+
+
   
 
   
@@ -1624,35 +1646,24 @@
   
   
   <script
-    src="https://npm.webcache.cn/gitalk@1.8.0/dist/gitalk.min.js"
+    src="https://npm.webcache.cn/twikoo@1.6.16/dist/twikoo.all.min.js"
     
     
     data-pjax
     
-    integrity="sha384-kspnZUWBoSWwoJHa0hBCXYbHGbhvU/lcEH5O8eVbSDhbPwsiVUTp/aGX/z/5EuMA" crossorigin="anonymous"
+    integrity="sha384-lDHsr5aZmkMS0eKnsUu6e9RWP&#43;dRmn7sgjRAKGOAoXfMyzbUK6Qi86zZK7R&#43;KvRV" crossorigin="anonymous"
   ></script>
 
 
-  
   <script data-pjax>
-    if (window.Gitalk) {
-      var gitalkId = 'location.pathname';
-      var gitalk = new Gitalk({
-        clientID: 'Ov23liyGSa8x9lVK08nc',
-        clientSecret: 'f3c0049ab01822dfd4f6e4b60f287bb294d6ee87',
-        repo: 'gittalk-for-pantsu0721',
-        owner: 'PantsuMeow',
-        admin: JSON.parse("\"[PantsuMeow]\""),
-        id: gitalkId, 
-        distractionFreeMode: false 
+    if (window.twikoo) {
+      twikoo.init({
+        envId: 'https:\/\/twikoo-for-pantsu0721.vercel.app\/',
+        el: '.tcomment',
+        region: '',
       })
-      if (document.getElementById('comments')) {
-        gitalk.render('comments')
-      }
     }
   </script>
-
-
 
 
 
@@ -1737,7 +1748,7 @@
   `;
   console.log(String.raw`%c ${reimuCopyright}`, "color: #fa7298;");
   console.log(
-    "%c AboutMe" + " %c https://pantsu0721.com ",
+    "%c AboutMe" + " %c https://meow.pantsu0721.top ",
     "color: white; background: #fa7298; padding:5px 0;",
     "padding:4px;border:1px solid #fa7298;",
   );

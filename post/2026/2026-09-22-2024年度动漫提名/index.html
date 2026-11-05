@@ -177,13 +177,6 @@
 
 
 
-  
-
-
-  <link rel="stylesheet" href="https://npm.webcache.cn/gitalk/dist/gitalk.css" />
-
-
-
 
 
   
@@ -914,6 +907,33 @@ Sensei 出自《蔚蓝档案 The Animation》
       
 
       
+        <a
+          data-aos="zoom-in"
+          href="https://blog.pantsu0721.top/post/2026/2026-09-22-2024%E5%B9%B4%E5%BA%A6%E5%8A%A8%E6%BC%AB%E6%8F%90%E5%90%8D/#comments"
+          class="article-comment-link"
+        >
+          <span
+            class="post-comments-count twikoo-comment-count"
+            data-path="https//blog.pantsu0721.top/post/2026/2026-09-22-2024%e5%b9%b4%e5%ba%a6%e5%8a%a8%e6%bc%ab%e6%8f%90%e5%90%8d/"
+            itemprop="commentCount"
+          ></span>
+          留言
+        </a>
+        <script>
+          twikoo.getCommentsCount({
+            envId: 'https:\/\/twikoo-for-pantsu0721.vercel.app\/',
+            region: '',
+            urls: [
+              'https\/\/blog.pantsu0721.top\/post\/2026\/2026-09-22-2024%e5%b9%b4%e5%ba%a6%e5%8a%a8%e6%bc%ab%e6%8f%90%e5%90%8d\/'
+            ],
+            includeReply: false
+          }).then((res) => {
+            document.querySelector('.twikoo-comment-count').innerText = res[0].count;
+          }).catch((err) => {
+            console.error(err);
+          });
+        </script>
+      
 
       
 
@@ -945,7 +965,7 @@ Sensei 出自《蔚蓝档案 The Animation》
           
           
             <img
-              data-src="/banners/15.avif"
+              data-src="/banners/7.avif"
               data-sizes="auto"
               alt="《天使☆嚣嚣 RE-BOOT!》游戏评价[回忆评价]"
               class="lazyload"
@@ -968,7 +988,7 @@ Sensei 出自《蔚蓝档案 The Animation》
           
           
             <img
-              data-src="/banners/1.avif"
+              data-src="/banners/15.avif"
               data-sizes="auto"
               alt="2025年度动漫提名"
               class="lazyload"
@@ -994,13 +1014,13 @@ Sensei 出自《蔚蓝档案 The Animation》
 
 
 
-
-
   <div
     id="comments"
-    class="gtcomment"
+    class="tcomment"
     data-aos="fade-up"
   ></div>
+
+
 
 
 
@@ -1791,6 +1811,8 @@ Sensei 出自《蔚蓝档案 The Animation》
 
 
 
+
+
   
 
   
@@ -1800,35 +1822,24 @@ Sensei 出自《蔚蓝档案 The Animation》
   
   
   <script
-    src="https://npm.webcache.cn/gitalk@1.8.0/dist/gitalk.min.js"
+    src="https://npm.webcache.cn/twikoo@1.6.16/dist/twikoo.all.min.js"
     
     
     data-pjax
     
-    integrity="sha384-kspnZUWBoSWwoJHa0hBCXYbHGbhvU/lcEH5O8eVbSDhbPwsiVUTp/aGX/z/5EuMA" crossorigin="anonymous"
+    integrity="sha384-lDHsr5aZmkMS0eKnsUu6e9RWP&#43;dRmn7sgjRAKGOAoXfMyzbUK6Qi86zZK7R&#43;KvRV" crossorigin="anonymous"
   ></script>
 
 
-  
   <script data-pjax>
-    if (window.Gitalk) {
-      var gitalkId = 'location.pathname';
-      var gitalk = new Gitalk({
-        clientID: 'Ov23liyGSa8x9lVK08nc',
-        clientSecret: 'f3c0049ab01822dfd4f6e4b60f287bb294d6ee87',
-        repo: 'gittalk-for-pantsu0721',
-        owner: 'PantsuMeow',
-        admin: JSON.parse("\"[PantsuMeow]\""),
-        id: gitalkId, 
-        distractionFreeMode: false 
+    if (window.twikoo) {
+      twikoo.init({
+        envId: 'https:\/\/twikoo-for-pantsu0721.vercel.app\/',
+        el: '.tcomment',
+        region: '',
       })
-      if (document.getElementById('comments')) {
-        gitalk.render('comments')
-      }
     }
   </script>
-
-
 
 
 
@@ -1913,7 +1924,7 @@ Sensei 出自《蔚蓝档案 The Animation》
   `;
   console.log(String.raw`%c ${reimuCopyright}`, "color: #fa7298;");
   console.log(
-    "%c AboutMe" + " %c https://pantsu0721.com ",
+    "%c AboutMe" + " %c https://meow.pantsu0721.top ",
     "color: white; background: #fa7298; padding:5px 0;",
     "padding:4px;border:1px solid #fa7298;",
   );

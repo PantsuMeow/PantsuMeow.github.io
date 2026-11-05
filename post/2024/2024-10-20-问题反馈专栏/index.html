@@ -175,13 +175,6 @@
 
 
 
-  
-
-
-  <link rel="stylesheet" href="https://npm.webcache.cn/gitalk/dist/gitalk.css" />
-
-
-
 
 
   
@@ -761,6 +754,33 @@
       
 
       
+        <a
+          data-aos="zoom-in"
+          href="https://blog.pantsu0721.top/post/2024/2024-10-20-%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88%E4%B8%93%E6%A0%8F/#comments"
+          class="article-comment-link"
+        >
+          <span
+            class="post-comments-count twikoo-comment-count"
+            data-path="https//blog.pantsu0721.top/post/2024/2024-10-20-%e9%97%ae%e9%a2%98%e5%8f%8d%e9%a6%88%e4%b8%93%e6%a0%8f/"
+            itemprop="commentCount"
+          ></span>
+          留言
+        </a>
+        <script>
+          twikoo.getCommentsCount({
+            envId: 'https:\/\/twikoo-for-pantsu0721.vercel.app\/',
+            region: '',
+            urls: [
+              'https\/\/blog.pantsu0721.top\/post\/2024\/2024-10-20-%e9%97%ae%e9%a2%98%e5%8f%8d%e9%a6%88%e4%b8%93%e6%a0%8f\/'
+            ],
+            includeReply: false
+          }).then((res) => {
+            document.querySelector('.twikoo-comment-count').innerText = res[0].count;
+          }).catch((err) => {
+            console.error(err);
+          });
+        </script>
+      
 
       
 
@@ -783,7 +803,7 @@
           
           
             <img
-              data-src="/banners/12.avif"
+              data-src="/banners/8.avif"
               data-sizes="auto"
               alt="《孤独摇滚！》动漫长评"
               class="lazyload"
@@ -806,7 +826,7 @@
           
           
             <img
-              data-src="/banners/24.avif"
+              data-src="/banners/20.avif"
               data-sizes="auto"
               alt="《别当欧尼酱了！》动漫长评"
               class="lazyload"
@@ -832,13 +852,13 @@
 
 
 
-
-
   <div
     id="comments"
-    class="gtcomment"
+    class="tcomment"
     data-aos="fade-up"
   ></div>
+
+
 
 
 
@@ -1622,6 +1642,8 @@
 
 
 
+
+
   
 
   
@@ -1631,35 +1653,24 @@
   
   
   <script
-    src="https://npm.webcache.cn/gitalk@1.8.0/dist/gitalk.min.js"
+    src="https://npm.webcache.cn/twikoo@1.6.16/dist/twikoo.all.min.js"
     
     
     data-pjax
     
-    integrity="sha384-kspnZUWBoSWwoJHa0hBCXYbHGbhvU/lcEH5O8eVbSDhbPwsiVUTp/aGX/z/5EuMA" crossorigin="anonymous"
+    integrity="sha384-lDHsr5aZmkMS0eKnsUu6e9RWP&#43;dRmn7sgjRAKGOAoXfMyzbUK6Qi86zZK7R&#43;KvRV" crossorigin="anonymous"
   ></script>
 
 
-  
   <script data-pjax>
-    if (window.Gitalk) {
-      var gitalkId = 'location.pathname';
-      var gitalk = new Gitalk({
-        clientID: 'Ov23liyGSa8x9lVK08nc',
-        clientSecret: 'f3c0049ab01822dfd4f6e4b60f287bb294d6ee87',
-        repo: 'gittalk-for-pantsu0721',
-        owner: 'PantsuMeow',
-        admin: JSON.parse("\"[PantsuMeow]\""),
-        id: gitalkId, 
-        distractionFreeMode: false 
+    if (window.twikoo) {
+      twikoo.init({
+        envId: 'https:\/\/twikoo-for-pantsu0721.vercel.app\/',
+        el: '.tcomment',
+        region: '',
       })
-      if (document.getElementById('comments')) {
-        gitalk.render('comments')
-      }
     }
   </script>
-
-
 
 
 
@@ -1744,7 +1755,7 @@
   `;
   console.log(String.raw`%c ${reimuCopyright}`, "color: #fa7298;");
   console.log(
-    "%c AboutMe" + " %c https://pantsu0721.com ",
+    "%c AboutMe" + " %c https://meow.pantsu0721.top ",
     "color: white; background: #fa7298; padding:5px 0;",
     "padding:4px;border:1px solid #fa7298;",
   );
