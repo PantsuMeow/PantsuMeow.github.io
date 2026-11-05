@@ -174,12 +174,12 @@
 
 
 
+
+
   
 
 
-  <link rel="stylesheet" href="https://npm.webcache.cn/@waline/client@2.15.8/dist/waline.css" />
-
-
+  <link rel="stylesheet" href="https://npm.webcache.cn/gitalk/dist/gitalk.css" />
 
 
 
@@ -795,11 +795,11 @@
             </li>
           
             <li>
-              <a href="https://blog.pantsu0721.top/post/2026/2026-10-02-2026%E5%B9%B44%E6%9C%88%E7%95%AA%E7%AE%80%E8%AF%84/">2026年4月番简评</a>
+              <a href="https://blog.pantsu0721.top/post/2026/2026-10-18-%E5%A4%A7%E5%AE%9D%E8%B4%9D/">大宝贝</a>
             </li>
           
             <li>
-              <a href="https://blog.pantsu0721.top/post/2026/2026-10-01-2025%E5%B9%B4%E5%BA%A6%E5%8A%A8%E6%BC%AB%E6%8F%90%E5%90%8D/">2025年度动漫提名</a>
+              <a href="https://blog.pantsu0721.top/post/2026/2026-10-02-2026%E5%B9%B44%E6%9C%88%E7%95%AA%E7%AE%80%E8%AF%84/">2026年4月番简评</a>
             </li>
           
         </ul>
@@ -922,6 +922,24 @@
             <span>
               <time
                 class="dt-published"
+                datetime="2026-10-18 00:00:00 &#43;0000 UTC"
+                itemprop="datePublished"
+                >2026-10</time
+              >
+            </span>
+          </div>
+          
+            <a class="archive-article-title" href="https://blog.pantsu0721.top/post/2026/2026-10-18-%E5%A4%A7%E5%AE%9D%E8%B4%9D/"
+              >大宝贝</a
+            >
+          
+        </li>
+      
+        <li class="archive-article">
+          <div class="archive-article-date-wrap">
+            <span>
+              <time
+                class="dt-published"
                 datetime="2026-10-02 00:00:00 &#43;0000 UTC"
                 itemprop="datePublished"
                 >2026-10</time
@@ -1021,24 +1039,6 @@
           
             <a class="archive-article-title" href="https://blog.pantsu0721.top/post/2026/2026-09-14-%E9%AD%94%E5%A5%B3%E7%9A%84%E5%A4%9C%E5%AE%B4%E6%B8%B8%E6%88%8F%E8%AF%84%E4%BB%B7%E5%9B%9E%E5%BF%86%E8%AF%84%E4%BB%B7/"
               >《魔女的夜宴》游戏评价[回忆评价]</a
-            >
-          
-        </li>
-      
-        <li class="archive-article">
-          <div class="archive-article-date-wrap">
-            <span>
-              <time
-                class="dt-published"
-                datetime="2026-09-14 00:00:01 &#43;0000 UTC"
-                itemprop="datePublished"
-                >2026-09</time
-              >
-            </span>
-          </div>
-          
-            <a class="archive-article-title" href="https://blog.pantsu0721.top/post/2026/2026-09-14-atri--my-dear-moments-%E6%B8%B8%E6%88%8F%E8%AF%84%E4%BB%B7%E5%9B%9E%E5%BF%86%E8%AF%84%E4%BB%B7/"
-              >《ATRI -My Dear Moments-》游戏评价[回忆评价]</a
             >
           
         </li>
@@ -1888,27 +1888,44 @@
 
 
 
-<script data-pjax type="module">
-  const { init } = await safeImport('https:\/\/npm.webcache.cn\/@waline\/client@2.15.8\/dist\/waline.mjs', 'sha384-9sbqJjrfGjbkI6\/PI4nU\/MvBfEmkkPC4YK9I4zBeMIf1CVCZdCMH\/KinBEAZII\/5');
-  if(_$('.wcomment')) {
-    window.walineInstance = init({
-      el: '.wcomment',
-      serverURL: 'https:\/\/walinesystem.vercel.app\/',
-      lang: 'zh-CN',
-      locale: JSON.parse("{}"),
-      emoji: JSON.parse("[\"https://unpkg.com/@waline/emojis@1.2.0/weibo\",\"https://unpkg.com/@waline/emojis@1.2.0/alus\",\"https://unpkg.com/@waline/emojis@1.2.0/bilibili\",\"https://unpkg.com/@waline/emojis@1.2.0/qq\",\"https://unpkg.com/@waline/emojis@1.2.0/tieba\",\"https://unpkg.com/@waline/emojis@1.2.0/tw-emoji\"]"),
-      meta: JSON.parse("[\"nick\",\"mail\",\"link\"]"),
-      requiredMeta: JSON.parse("[\"nick\",\"mail\"]"),
-      wordLimit:  0 ,
-      comment: true,
-      pageSize:  10 ,
-      dark: 'html[data-theme="dark"]',
-      pageview:  true ,
-    });
-  }
-</script>
 
 
+  
+
+  
+  
+  
+  
+  
+  
+  <script
+    src="https://npm.webcache.cn/gitalk@1.8.0/dist/gitalk.min.js"
+    
+    
+    data-pjax
+    
+    integrity="sha384-kspnZUWBoSWwoJHa0hBCXYbHGbhvU/lcEH5O8eVbSDhbPwsiVUTp/aGX/z/5EuMA" crossorigin="anonymous"
+  ></script>
+
+
+  
+  <script data-pjax>
+    if (window.Gitalk) {
+      var gitalkId = 'location.pathname';
+      var gitalk = new Gitalk({
+        clientID: 'Ov23liyGSa8x9lVK08nc',
+        clientSecret: 'f3c0049ab01822dfd4f6e4b60f287bb294d6ee87',
+        repo: 'gittalk-for-pantsu0721',
+        owner: 'PantsuMeow',
+        admin: JSON.parse("\"[PantsuMeow]\""),
+        id: gitalkId, 
+        distractionFreeMode: false 
+      })
+      if (document.getElementById('comments')) {
+        gitalk.render('comments')
+      }
+    }
+  </script>
 
 
 

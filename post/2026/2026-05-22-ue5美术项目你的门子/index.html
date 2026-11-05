@@ -175,12 +175,12 @@
 
 
 
+
+
   
 
 
-  <link rel="stylesheet" href="https://npm.webcache.cn/@waline/client@2.15.8/dist/waline.css" />
-
-
+  <link rel="stylesheet" href="https://npm.webcache.cn/gitalk/dist/gitalk.css" />
 
 
 
@@ -752,36 +752,11 @@
       
 
       
-        <a
-          data-aos="zoom-in"
-          href="https://blog.pantsu0721.top/post/2026/2026-05-22-ue5%E7%BE%8E%E6%9C%AF%E9%A1%B9%E7%9B%AE%E4%BD%A0%E7%9A%84%E9%97%A8%E5%AD%90/#comments"
-          class="article-comment-link"
-        >
-          <span
-            class="post-comments-count waline-comment-count"
-            data-path="https//blog.pantsu0721.top/post/2026/2026-05-22-ue5%e7%be%8e%e6%9c%af%e9%a1%b9%e7%9b%ae%e4%bd%a0%e7%9a%84%e9%97%a8%e5%ad%90/"
-            itemprop="commentCount"
-          ></span>
-          留言
-        </a>
-      
 
       
 
       
 
-      
-        <span
-          data-aos="zoom-in"
-          class="article-visitor-link"
-        >
-          <span
-            class="waline-pageview-count"
-            data-path="/post/2026/2026-05-22-ue5%E7%BE%8E%E6%9C%AF%E9%A1%B9%E7%9B%AE%E4%BD%A0%E7%9A%84%E9%97%A8%E5%AD%90/"
-            >0</span
-          >
-          <em class="post-meta-item-text">阅读量</em>
-        </span>
       
       <ul class="article-tag-list" itemprop="keywords">
   
@@ -810,7 +785,7 @@
           
           
             <img
-              data-src="/banners/7.avif"
+              data-src="/banners/25.avif"
               data-sizes="auto"
               alt="2025年10月番简评"
               class="lazyload"
@@ -833,7 +808,7 @@
           
           
             <img
-              data-src="/banners/2.avif"
+              data-src="/banners/20.avif"
               data-sizes="auto"
               alt="2026年1月番简评"
               class="lazyload"
@@ -857,15 +832,15 @@
 
 
 
+
+
+
+
   <div
     id="comments"
-    class="wcomment"
+    class="gtcomment"
     data-aos="fade-up"
   ></div>
-
-
-
-
 
 
 
@@ -1638,27 +1613,44 @@
 
 
 
-<script data-pjax type="module">
-  const { init } = await safeImport('https:\/\/npm.webcache.cn\/@waline\/client@2.15.8\/dist\/waline.mjs', 'sha384-9sbqJjrfGjbkI6\/PI4nU\/MvBfEmkkPC4YK9I4zBeMIf1CVCZdCMH\/KinBEAZII\/5');
-  if(_$('.wcomment')) {
-    window.walineInstance = init({
-      el: '.wcomment',
-      serverURL: 'https:\/\/walinesystem.vercel.app\/',
-      lang: 'zh-CN',
-      locale: JSON.parse("{}"),
-      emoji: JSON.parse("[\"https://unpkg.com/@waline/emojis@1.2.0/weibo\",\"https://unpkg.com/@waline/emojis@1.2.0/alus\",\"https://unpkg.com/@waline/emojis@1.2.0/bilibili\",\"https://unpkg.com/@waline/emojis@1.2.0/qq\",\"https://unpkg.com/@waline/emojis@1.2.0/tieba\",\"https://unpkg.com/@waline/emojis@1.2.0/tw-emoji\"]"),
-      meta: JSON.parse("[\"nick\",\"mail\",\"link\"]"),
-      requiredMeta: JSON.parse("[\"nick\",\"mail\"]"),
-      wordLimit:  0 ,
-      comment: true,
-      pageSize:  10 ,
-      dark: 'html[data-theme="dark"]',
-      pageview:  true ,
-    });
-  }
-</script>
 
 
+  
+
+  
+  
+  
+  
+  
+  
+  <script
+    src="https://npm.webcache.cn/gitalk@1.8.0/dist/gitalk.min.js"
+    
+    
+    data-pjax
+    
+    integrity="sha384-kspnZUWBoSWwoJHa0hBCXYbHGbhvU/lcEH5O8eVbSDhbPwsiVUTp/aGX/z/5EuMA" crossorigin="anonymous"
+  ></script>
+
+
+  
+  <script data-pjax>
+    if (window.Gitalk) {
+      var gitalkId = 'location.pathname';
+      var gitalk = new Gitalk({
+        clientID: 'Ov23liyGSa8x9lVK08nc',
+        clientSecret: 'f3c0049ab01822dfd4f6e4b60f287bb294d6ee87',
+        repo: 'gittalk-for-pantsu0721',
+        owner: 'PantsuMeow',
+        admin: JSON.parse("\"[PantsuMeow]\""),
+        id: gitalkId, 
+        distractionFreeMode: false 
+      })
+      if (document.getElementById('comments')) {
+        gitalk.render('comments')
+      }
+    }
+  </script>
 
 
 

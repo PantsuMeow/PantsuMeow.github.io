@@ -175,12 +175,12 @@
 
 
 
+
+
   
 
 
-  <link rel="stylesheet" href="https://npm.webcache.cn/@waline/client@2.15.8/dist/waline.css" />
-
-
+  <link rel="stylesheet" href="https://npm.webcache.cn/gitalk/dist/gitalk.css" />
 
 
 
@@ -1457,36 +1457,11 @@
       
 
       
-        <a
-          data-aos="zoom-in"
-          href="https://blog.pantsu0721.top/post/2025/2025-03-15-2025%E8%BF%BD%E7%95%AA%E5%88%97%E8%A1%A8/#comments"
-          class="article-comment-link"
-        >
-          <span
-            class="post-comments-count waline-comment-count"
-            data-path="https//blog.pantsu0721.top/post/2025/2025-03-15-2025%e8%bf%bd%e7%95%aa%e5%88%97%e8%a1%a8/"
-            itemprop="commentCount"
-          ></span>
-          留言
-        </a>
-      
 
       
 
       
 
-      
-        <span
-          data-aos="zoom-in"
-          class="article-visitor-link"
-        >
-          <span
-            class="waline-pageview-count"
-            data-path="/post/2025/2025-03-15-2025%E8%BF%BD%E7%95%AA%E5%88%97%E8%A1%A8/"
-            >0</span
-          >
-          <em class="post-meta-item-text">阅读量</em>
-        </span>
       
       <ul class="article-tag-list" itemprop="keywords">
   
@@ -1515,7 +1490,7 @@
           
           
             <img
-              data-src="/banners/9.avif"
+              data-src="/banners/20.avif"
               data-sizes="auto"
               alt="新年快乐！"
               class="lazyload"
@@ -1538,7 +1513,7 @@
           
           
             <img
-              data-src="/banners/1.avif"
+              data-src="/banners/21.avif"
               data-sizes="auto"
               alt="Bilibili大学视频资源分享"
               class="lazyload"
@@ -1562,15 +1537,15 @@
 
 
 
+
+
+
+
   <div
     id="comments"
-    class="wcomment"
+    class="gtcomment"
     data-aos="fade-up"
   ></div>
-
-
-
-
 
 
 
@@ -2354,27 +2329,44 @@
 
 
 
-<script data-pjax type="module">
-  const { init } = await safeImport('https:\/\/npm.webcache.cn\/@waline\/client@2.15.8\/dist\/waline.mjs', 'sha384-9sbqJjrfGjbkI6\/PI4nU\/MvBfEmkkPC4YK9I4zBeMIf1CVCZdCMH\/KinBEAZII\/5');
-  if(_$('.wcomment')) {
-    window.walineInstance = init({
-      el: '.wcomment',
-      serverURL: 'https:\/\/walinesystem.vercel.app\/',
-      lang: 'zh-CN',
-      locale: JSON.parse("{}"),
-      emoji: JSON.parse("[\"https://unpkg.com/@waline/emojis@1.2.0/weibo\",\"https://unpkg.com/@waline/emojis@1.2.0/alus\",\"https://unpkg.com/@waline/emojis@1.2.0/bilibili\",\"https://unpkg.com/@waline/emojis@1.2.0/qq\",\"https://unpkg.com/@waline/emojis@1.2.0/tieba\",\"https://unpkg.com/@waline/emojis@1.2.0/tw-emoji\"]"),
-      meta: JSON.parse("[\"nick\",\"mail\",\"link\"]"),
-      requiredMeta: JSON.parse("[\"nick\",\"mail\"]"),
-      wordLimit:  0 ,
-      comment: true,
-      pageSize:  10 ,
-      dark: 'html[data-theme="dark"]',
-      pageview:  true ,
-    });
-  }
-</script>
 
 
+  
+
+  
+  
+  
+  
+  
+  
+  <script
+    src="https://npm.webcache.cn/gitalk@1.8.0/dist/gitalk.min.js"
+    
+    
+    data-pjax
+    
+    integrity="sha384-kspnZUWBoSWwoJHa0hBCXYbHGbhvU/lcEH5O8eVbSDhbPwsiVUTp/aGX/z/5EuMA" crossorigin="anonymous"
+  ></script>
+
+
+  
+  <script data-pjax>
+    if (window.Gitalk) {
+      var gitalkId = 'location.pathname';
+      var gitalk = new Gitalk({
+        clientID: 'Ov23liyGSa8x9lVK08nc',
+        clientSecret: 'f3c0049ab01822dfd4f6e4b60f287bb294d6ee87',
+        repo: 'gittalk-for-pantsu0721',
+        owner: 'PantsuMeow',
+        admin: JSON.parse("\"[PantsuMeow]\""),
+        id: gitalkId, 
+        distractionFreeMode: false 
+      })
+      if (document.getElementById('comments')) {
+        gitalk.render('comments')
+      }
+    }
+  </script>
 
 
 
